@@ -11,7 +11,7 @@ In order to use the EWSofware List Controls Library you will need Visual Studio 
 In order to build the source code you will need the following tools:
 
 * Required:
-  - Visual Studio 2010 SP1 or later.  Required to build the projects for the library and demos.
+  - Visual Studio 2022 or later.  Required to build the projects for the library and demos.
 * Optional:
   - [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB).  Used to build the help file.
 
@@ -21,8 +21,6 @@ In order to build the source code you will need the following tools:
 *Deployment* - This folder contains the deployment resources (the libraries and help file resulting from the build).
 
 *Doc* - This folder contains the documentation project for the library.
-
-*NuGet* - This folder contains the files used to generate the NuGet packages.
 
 *Source* - This folder contains the source code for the list controls library project.
 
