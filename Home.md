@@ -30,14 +30,9 @@ To build the projects, open the solution files (_\*.sln_) in each of the *Source
 prompt to build the projects.
 
 ## Making a Donation
-If you would like to support this project, you can make a donation of any amount you like by clicking on the
-PayPal donation button below. If you would prefer to donate via check or money order (USD), please send me an
-e-mail at Eric@EWoodruff.us and I will reply with my mailing address.
+If you would like to support this project, you can make a donation of any amount you like by clicking on the PayPal donation button below.  Another option is to click the **Sponsor** button on the project home page to sponsor the project on GitHub with either a one-time or monthly amount.
 
-[![Make donations with PayPal - It's fast, free and secure!](https://raw.githubusercontent.com/EWSoftware/ListControls/master/Doc/media/PayPal.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2VSHCE5QVTAF2)
-
-The above method of donating is secure. PayPal guarantees your privacy and security. I never receive details
-of your payment other than the amount, your name, e-mail address, and any optionally entered information.
+[![Make donations with PayPal - It's fast, free and secure!](https://raw.githubusercontent.com/EWSoftware/ListControls/master/Doc/media/PayPal.gif)](https://www.paypal.com/donate/?hosted_button_id=2VSHCE5QVTAF2)
 
 Thanks to those of you that have made a donation. It is much appreciated!
 
